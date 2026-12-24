@@ -1,0 +1,47 @@
+{
+  "project": "Mandarin Fish Open World （鳜鱼江湖）",
+  "title": "Mandarin Fish Open World",
+  "competition": "make.fun — Make the best open world game",
+  "competition_url": "https://make.fun/bounty/best-open-world-game-20261224-0000",
+  "deadline": "2026-12-27T08:00:00+08:00",
+  "created_at": "2026-12-25T06:29:00+08:00",
+  "packaged_at": "2026-12-25T06:45:00+08:00",
+  "author": "LiHeng （天中豫鳜人） and AI team, coordinated by Nyx (Muse)",
+  "tools": [
+    "Muse (AI agent) for game design and code generation",
+    "Canvas 2D",
+    "WebAudio (synthesized sound effects)",
+    "Node.js for syntax check and smoke test"
+  ],
+  "entry_point": "main.ts",
+  "playable_build": "index.html",
+  "license": "MIT",
+  "files": [
+    {
+      "path": "index.html",
+      "bytes": 26998,
+      "sha256": "49af57622681e174e6d390d9dd00510dd06c5adffc7e3d8c07119cb24602550a"
+    },
+    {
+      "path": "main.ts",
+      "bytes": 22493,
+      "sha256": "d4d0462769e7a5668877a3ec33daa3f1d3a9e952498196ea4c9f7e03a719a76d"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1063,
+      "sha256": "2ee2d7ae4179bdf92e22eebbe51b8498457a6b334ca17b488a7dff651a8e754c"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2240,
+      "sha256": "6a513f913035f67bd714dda14996514caac605d215f7c9a6d4f22fb3be782336"
+    }
+  ],
+  "verification": [
+    "node --check on extracted game JS: passed",
+    "DOM-stub smoke test simulating move/cast/bite/strike/reel/catch/render loop: no errors",
+    "index.html scanned: no external URLs, src=, @import or url() references; runs offline via file://",
+    "index.html size well under the 5 MB limit"
+  ]
+}
