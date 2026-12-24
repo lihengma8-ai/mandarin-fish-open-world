@@ -1,5 +1,9 @@
 # Mandarin Fish Open World · 鳜鱼江湖
 
+[![make.fun bounty](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/lihengma8-ai/mandarin-fish-open-world/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/lihengma8-ai/mandarin-fish-open-world/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+
 An open-world fishing game in a single HTML file. Row your boat across a
 large lake, explore 12 fishing spots, and hunt for the prized mandarin fish
 （鳜鱼） — the king of the lake.
